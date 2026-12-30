@@ -2,17 +2,7 @@
 
 I learned how generative models represent probability distributions and how their training objectives shape what they learn. For models with intractable likelihoods, I studied **variational bounds**, **density ratios**, and **score functions**.
 
-## Theoretical foundations
-
-I used **d-separation** to identify conditional independence in Bayesian networks. For Markov networks, I studied the **Hammersley–Clifford theorem**. It connects the Markov properties of a strictly positive distribution to its factorization over graph cliques.
-
-In **variational inference**, I derived the evidence lower bound (ELBO) and the exact gap between the bound and the log likelihood.
-
-$$
-\log p_\theta(x) = \mathrm{ELBO}(x) + D_{\mathrm{KL}}\!\left(q_\phi(z\mid x)\,\|\,p_\theta(z\mid x)\right)
-$$
-
-The gap is the **KL divergence** from the approximate posterior to the true posterior. It vanishes when the two distributions agree.
+---
 
 ## Theoretical assignments
 

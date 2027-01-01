@@ -35,5 +35,4 @@ I studied the **matrix Bernstein and Khintchine inequalities** and how they cont
 ## Applications and course materials
 
 - [Final problems](./Final/) include portfolio optimization when the number of assets exceeds the number of observations. I studied how errors in the sample mean and covariance affect estimated returns and risk.
-- [Project materials](./Project/) connect **Gaussian randomized smoothing** to certified robustness. The gap between the leading class probabilities helps determine how much an input can change while the smoothed prediction stays the same.
-- [Lecture notes](./Notes/HDP_Notes.pdf) by Mohammad Eshtehardian · [Reference texts](./Sources/)
+- [Lecture notes](./Notes/HDP_Notes.pdf) by Parisa Mohammadi · [Reference texts](./Sources/)

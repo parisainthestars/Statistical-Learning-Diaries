@@ -1,21 +1,31 @@
-# Information Theory, Statistics, and Learning
+# Information Theory, Statistics, and Learning (ITSL)
 
-This repository contains my coursework for the **Information Theory, Statistics, and Learning (ITSL)** course.  
-The homework folders mainly include theoretical exercises, derivations, and mathematical problem solving.  
-The repository also includes the final course project presentation.
+**Sharif University of Technology · Department of Electrical Engineering · Spring 2024**
 
-## Repository Contents
+I audited **Information Theory, Statistics, and Learning** (EE 25110) taught by **Prof. Mohammad Hossein Yassaee**. The four homework sets explore how to tell probability distributions apart and how accurately we can estimate an unknown quantity from a limited number of observations.
 
-| Section | Description | Link |
-|---|---|---|
-| Homeworks | Theoretical homework assignments for the ITSL course | `./Homeworks/` |
-| **Privacy Preserving / Generalization Bound** | Final project slides about privacy-preserving federated learning, differential privacy, contraction coefficients, and generalization bounds | [Project Slides](./itsl_privacy_generalization_presentation.pdf) |
+Each folder contains the original problem set in Persian and handwritten solutions.
 
-## Project
+## [Homework I — Hypothesis Testing and Channel Capacity](./HW%20I/)
 
-The final project, **Privacy Preserving / Generalization Bound**, studies how privacy mechanisms in federated learning can be analyzed using tools from information theory, statistics, and learning theory.  
-The slides focus on federated learning, differential privacy, Gaussian mechanisms, $E_\epsilon$-divergence, contraction coefficients, and their connection to privacy and generalization.
+I studied how **total variation distance** relates to the probability of error in binary hypothesis testing. For two Gaussian distributions, I examined how the Neyman–Pearson region changes as the number of observations increases. The remaining exercises cover sufficient statistics and the capacity of point-to-point and multiple-access channels.
 
-## License
+[Problem set](./HW%20I/pset1.pdf) · [Handwritten solutions](./HW%20I/HW%231_solution.pdf)
 
-This repository is for academic coursework.
+## [Homework II — Large Deviations and Error Exponents](./HW%20II/)
+
+I used **large deviation theory** to study how quickly the two types of testing errors decrease as the sample size grows. I explored the trade-off between their error exponents, the role of **Chernoff information**, and tail probabilities for binomial and Poisson distributions.
+
+[Problem set](./HW%20II/pset2.pdf) · [Handwritten solutions](./HW%20II/HW%232_solution.pdf)
+
+## [Homework III — Divergences and Statistical Inference](./HW%20III/)
+
+I compared total variation distance with **Kullback–Leibler divergence** and **chi-squared divergence**. I also studied how mutual information can bound estimation error and how to detect community structure in a random graph using the **stochastic block model**.
+
+[Problem set](./HW%20III/pset3.pdf) · [Handwritten solutions](./HW%20III/HW%233_solution.pdf)
+
+## [Homework IV — Minimax Lower Bounds](./HW%20IV/)
+
+I studied **Fano’s inequality** and an extension of **Le Cam’s method** that compares one distribution with a mixture of alternatives. One exercise used this idea to bound how accurately any estimator can recover the largest of several unknown Gaussian means.
+
+[Problem set](./HW%20IV/pset4.pdf) · [Handwritten solutions](./HW%20IV/HW%234_solution.PDF)
